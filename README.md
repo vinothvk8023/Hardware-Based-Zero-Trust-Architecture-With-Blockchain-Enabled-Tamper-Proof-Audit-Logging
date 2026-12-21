@@ -62,7 +62,6 @@ Objective: Move traffic to B safely and return to a single active gateway withou
 21.Error Handling, Retries, Rollback, and Graceful Shutdown:
 Objective: Fail safely and recover without losing audit data.
 
-22.
 
 
 
